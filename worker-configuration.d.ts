@@ -6,6 +6,18 @@ declare namespace Cloudflare {
 		mainModule: typeof import("./src/index");
 	}
 	interface Env {
+		// Upstash Redis secrets
+		// Add as many as needed: UPSTASH_URL_1, UPSTASH_TOKEN_1, UPSTASH_URL_2, UPSTASH_TOKEN_2, etc.
+		UPSTASH_URL_1?: string;
+		UPSTASH_TOKEN_1?: string;
+		UPSTASH_URL_2?: string;
+		UPSTASH_TOKEN_2?: string;
+		UPSTASH_URL_3?: string;
+		UPSTASH_TOKEN_3?: string;
+		UPSTASH_URL_4?: string;
+		UPSTASH_TOKEN_4?: string;
+		UPSTASH_URL_5?: string;
+		UPSTASH_TOKEN_5?: string;
 	}
 }
 interface Env extends Cloudflare.Env {}
